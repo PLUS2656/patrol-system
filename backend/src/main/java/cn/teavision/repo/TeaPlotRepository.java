@@ -1,0 +1,1 @@
+package cn.teavision.repo; import cn.teavision.model.TeaPlot; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface TeaPlotRepository extends JpaRepository<TeaPlot,Long>{Optional<TeaPlot> findByPlotName(String v);List<TeaPlot> findAllByProjectIdOrderById(Long projectId);boolean existsByProjectId(Long projectId);}
